@@ -1,5 +1,7 @@
 # Amin Mahmoud - Portfolio Data Engineer
 
+> **Interface Web Interactive (Schémas d'Architecture & Benchmarks) :** [https://mahmoudaminfr-dotcom.github.io/amin-mahmoud-data-portfolio/](https://mahmoudaminfr-dotcom.github.io/amin-mahmoud-data-portfolio/)
+
 Ingénieur Data spécialisé dans la conception, l'automatisation et la mise en production de plateformes de données fiables, sobres et sécurisées : pipelines **Batch & Streaming CDC**, architectures **Lakehouse & Data Warehouse**, infrastructures **Cloud (AWS, GCP)**, gouvernance **RGPD / RBAC** et industrialisation de systèmes **NLP / RAG & MLOps**.
 
 ---
