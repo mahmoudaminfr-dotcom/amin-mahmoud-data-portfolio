@@ -49,8 +49,8 @@
   <main class="container main-content">
     <section id="realisations">
       <div class="section-header">
-        <h2>Réalisations Techniques &amp; Architectures</h2>
-        <p>Cliquez sur un schéma d'architecture ou un tableau de bord pour l'inspecter en haute définition, ou filtrez par domaine d'expertise.</p>
+        <h2>Réalisations Techniques par Organisation Cliente</h2>
+        <p>Chaque carte affiche en première vue le logo de l'entreprise cliente : cliquez sur <strong>Voir le Logigramme</strong> pour afficher son schéma d'architecture technique, puis cliquez sur l'image pour l'agrandir en haute définition.</p>
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Filtrer par domaine">
@@ -64,200 +64,137 @@
       <div class="project-grid">
         <article class="project-card" data-category="streaming cloud-elt">
           <div class="card-media">
-            <img src="assets/images/sport-data-architecture.png" alt="Architecture globale Sport Data Solution" class="preview-img" data-caption="Sport Data Solution — Architecture découplée CDC temps réel et Lakehouse Médaillon">
+            <img src="assets/images/sport-data-logo.png" alt="Logo entreprise cliente Sport Data Solution" class="preview-img" data-caption-logo="Client : Sport Data Solution — Performance RH, Mobilité Durable & Analytique Sportive" data-caption-diagram="Sport Data Solution — Logigramme d'architecture découplée à deux vitesses (CDC temps réel & Lakehouse)">
             <div class="media-bar">
               <span class="domain-tag">Streaming CDC &amp; Lakehouse</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/sport-data-architecture.png" data-secondary="assets/images/sport-data-powerbi.png" data-label-primary="Voir Dashboard Power BI" data-label-secondary="Voir Architecture">Voir Dashboard Power BI</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/sport-data-logo.png" data-secondary="assets/images/sport-data-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>Sport Data Solution — Plateforme Hybride CDC &amp; Lakehouse</h3>
-            <p class="card-desc">
-              Plateforme à deux vitesses automatisant l'éligibilité aux avantages salariés (mobilité durable et bien-être sportif) : capture WAL temps réel vers Slack et recalcul analytique quotidien Médaillon sans JVM sous Kestra.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> Notification CDC <code>&lt; 1 s</code> | Recalcul Gold <code>~100 ms</code> (<code>161</code> salariés, <code>1 723</code> séances, budget certifié <code>168 824,50 EUR</code>) | <code>22/22</code> contrats Soda Core | <code>36/36</code> tests <code>pytest</code>.
-            </div>
-            <div class="stack-tags">
-              <span>PostgreSQL 16</span><span>Debezium</span><span>Redpanda</span><span>Polars</span><span>DuckDB</span><span>Delta Lake</span><span>Kestra</span><span>Soda Core</span><span>Power BI</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Plateforme à deux vitesses automatisant l'éligibilité aux avantages salariés (mobilité durable et bien-être sportif) : capture WAL temps réel vers Slack et recalcul analytique quotidien Médaillon sans JVM sous Kestra.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Notification CDC <code>&lt; 1 s</code> | Recalcul Gold <code>~100 ms</code> (<code>161</code> salariés, <code>1 723</code> séances, budget certifié <code>168 824,50 EUR</code>) | <code>22/22</code> contrats Soda Core | <code>36/36</code> tests <code>pytest</code>.</div>
+            <div class="stack-tags"><span>PostgreSQL 16</span><span>Debezium</span><span>Redpanda</span><span>Polars</span><span>DuckDB</span><span>Delta Lake</span><span>Kestra</span><span>Soda Core</span><span>Power BI</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="rag-mlops">
           <div class="card-media">
-            <img src="assets/images/puls-events-architecture.png" alt="Architecture du moteur RAG Puls-Events" class="preview-img" data-caption="Puls-Events — Pipeline d'indexation vectorielle Open Agenda et génération augmentée Mistral">
+            <img src="assets/images/puls-events-logo.png" alt="Logo entreprise cliente Puls-Events" class="preview-img" data-caption-logo="Client : Puls-Events — Plateforme de Découverte d'Événements Culturels en Temps Réel" data-caption-diagram="Puls-Events — Logigramme d'architecture du moteur RAG (Open Agenda, FAISS & Mistral)">
             <div class="media-bar">
               <span class="domain-tag">NLP &amp; Recherche Vectorielle RAG</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/puls-events-architecture.png" data-secondary="assets/images/puls-events-benchmark.png" data-label-primary="Voir Benchmark Qualité" data-label-secondary="Voir Architecture">Voir Benchmark Qualité</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/puls-events-logo.png" data-secondary="assets/images/puls-events-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>Puls-Events — Moteur de Recherche Sémantique &amp; Assistant RAG</h3>
-            <p class="card-desc">
-              Assistant de recommandation culturelle sur données Open Agenda actualisées : normalisation stricte des horaires locaux (Europe/Paris), découpage contextuel enrichi, indexation FAISS et évaluation automatisée anti-hallucination.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> <code>1 000</code> événements (<code>2 703</code> vecteurs dim. <code>1024</code>) | Recherche FAISS <code>0,42 ms</code> | Hit Rate @ 5 : <code>87,5 %</code> | Exactitude des 5 faits clés : <code>100 %</code> sur le Top-5 | Garde-fous hors-périmètre : <code>100 %</code>.
-            </div>
-            <div class="stack-tags">
-              <span>Python 3.12</span><span>LangChain</span><span>Mistral</span><span>FAISS</span><span>Open Agenda API</span><span>Streamlit</span><span>pytest</span><span>GitHub Actions</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Assistant de recommandation culturelle sur données Open Agenda actualisées : normalisation stricte des horaires locaux (Europe/Paris), découpage contextuel enrichi, indexation FAISS et évaluation automatisée anti-hallucination.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>1 000</code> événements (<code>2 703</code> vecteurs dim. <code>1024</code>) | Recherche FAISS <code>0,42 ms</code> | Hit Rate @ 5 : <code>87,5 %</code> | Exactitude des 5 faits clés : <code>100 %</code> sur le Top-5 | Garde-fous hors-périmètre : <code>100 %</code>.</div>
+            <div class="stack-tags"><span>Python 3.12</span><span>LangChain</span><span>Mistral</span><span>FAISS</span><span>Open Agenda API</span><span>Streamlit</span><span>pytest</span><span>GitHub Actions</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="cloud-elt">
           <div class="card-media">
-            <img src="assets/images/bottleneck-architecture.png" alt="Logigramme du pipeline Kestra BottleNeck" class="preview-img" data-caption="BottleNeck — Orchestration Kestra, staging isolé DuckDB et publication atomique">
+            <img src="assets/images/bottleneck-logo.png" alt="Logo entreprise cliente BottleNeck" class="preview-img" data-caption-logo="Client : BottleNeck — Maison de Vins Fins, Millésimes d'Exception & E-Commerce" data-caption-diagram="BottleNeck — Logigramme d'orchestration Kestra, staging isolé DuckDB et contrôles Fail-Fast">
             <div class="media-bar">
               <span class="domain-tag">Orchestration &amp; Qualité Fail-Fast</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/bottleneck-architecture.png" data-secondary="assets/images/bottleneck-kestra.png" data-label-primary="Voir Topologie Kestra" data-label-secondary="Voir Logigramme">Voir Topologie Kestra</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/bottleneck-logo.png" data-secondary="assets/images/bottleneck-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>BottleNeck — Orchestration Kestra &amp; Réconciliation ERP/CMS</h3>
-            <p class="card-desc">
-              Automatisation mensuelle du rapprochement entre référentiel ERP et ventes e-commerce : staging isolé respectant le verrou d'écriture DuckDB, contrôles bloquants à chaque étape, exports parallèles et pointeur atomique.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> <code>714</code> produits réconciliés | Chiffre d'affaires certifié : <code>70 568,60 EUR</code> | <code>5/5</code> portes de tests Fail-Fast | Détection Z-score (<code>30</code> millésimes premium / <code>684</code> courants).
-            </div>
-            <div class="stack-tags">
-              <span>Kestra</span><span>DuckDB</span><span>Python</span><span>SQL</span><span>Pandas</span><span>Docker Compose</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Automatisation mensuelle du rapprochement entre référentiel ERP et ventes e-commerce : staging isolé respectant le verrou d'écriture DuckDB, contrôles bloquants à chaque étape, exports parallèles et pointeur atomique.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>714</code> produits réconciliés | Chiffre d'affaires certifié : <code>70 568,60 EUR</code> | <code>5/5</code> portes de tests Fail-Fast | Détection Z-score (<code>30</code> millésimes premium / <code>684</code> courants).</div>
+            <div class="stack-tags"><span>Kestra</span><span>DuckDB</span><span>Python</span><span>SQL</span><span>Pandas</span><span>Docker Compose</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="streaming cloud-elt">
           <div class="card-media">
-            <img src="assets/images/indutechdata-hybrid-aws.png" alt="Architecture Cloud hybride AWS InduTechData" class="preview-img" data-caption="InduTechData — Architecture hybride On-Premise vers AWS et streaming temps réel Redpanda / PySpark">
+            <img src="assets/images/indutechdata-logo.png" alt="Logo entreprise cliente InduTechData" class="preview-img" data-caption-logo="Client : InduTechData — Systèmes Industriels Connectés & Infrastructure Cloud Hybride" data-caption-diagram="InduTechData — Schéma d'infrastructure Cloud hybride On-Premise vers AWS & Streaming">
             <div class="media-bar">
               <span class="domain-tag">Cloud Hybride AWS &amp; Streaming</span>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/indutechdata-logo.png" data-secondary="assets/images/indutechdata-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>InduTechData — Architecture Cloud Hybride AWS &amp; PySpark Streaming</h3>
-            <p class="card-desc">
-              Modélisation d'une infrastructure hybride sécurisée (On-Premise vers AWS S3, Redshift, EventBridge) couplée à un pipeline conteneurisé de traitement en continu de tickets clients sous Redpanda et PySpark Structured Streaming.
-            </p>
-            <div class="metrics-box">
-              <strong>Résultats vérifiés :</strong> Ingestion continue sans perte via volume persistant Redpanda | Enrichissement par priorité au fil de l'eau | Export analytique colonnaire Parquet et agrégation temps réel par équipe.
-            </div>
-            <div class="stack-tags">
-              <span>AWS</span><span>Redpanda</span><span>PySpark Streaming</span><span>Python</span><span>Parquet</span><span>Docker Compose</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Modélisation d'une infrastructure hybride sécurisée (On-Premise vers AWS S3, Redshift, EventBridge) couplée à un pipeline conteneurisé de traitement en continu de tickets clients sous Redpanda et PySpark Structured Streaming.</p>
+            <div class="metrics-box"><strong>Résultats vérifiés :</strong> Ingestion continue sans perte via volume persistant Redpanda | Enrichissement par priorité au fil de l'eau | Export analytique colonnaire Parquet et agrégation temps réel par équipe.</div>
+            <div class="stack-tags"><span>AWS</span><span>Redpanda</span><span>PySpark Streaming</span><span>Python</span><span>Parquet</span><span>Docker Compose</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="cloud-elt">
           <div class="card-media">
-            <img src="assets/images/greenandcoop-aws-arch.png" alt="Architecture physique AWS GreenAndCoop" class="preview-img" data-caption="GreenAndCoop — Architecture ELT Airbyte, dbt Core, Amazon RDS PostgreSQL et ECS">
+            <img src="assets/images/greenandcoop-logo.png" alt="Logo entreprise cliente GreenAndCoop" class="preview-img" data-caption-logo="Client : GreenAndCoop — Coopérative d'Électricité 100 % Renouvelable (Hauts-de-France)" data-caption-diagram="GreenAndCoop — Logigramme d'architecture ELT météorologique (Airbyte, dbt Core & AWS RDS)">
             <div class="media-bar">
               <span class="domain-tag">Pipeline ELT &amp; Modélisation dbt</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/greenandcoop-aws-arch.png" data-secondary="assets/images/greenandcoop-star-schema.png" data-label-primary="Voir Modèle en Étoile" data-label-secondary="Voir Architecture AWS">Voir Modèle en Étoile</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/greenandcoop-logo.png" data-secondary="assets/images/greenandcoop-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>GreenAndCoop — Pipeline ELT Météorologique Airbyte, dbt &amp; AWS</h3>
-            <p class="card-desc">
-              Unification résiliente de relevés météorologiques hétérogènes (flux JSON InfoClimat et stations Excel Weather Underground) vers PostgreSQL / Amazon RDS (Paris) pour alimenter les prévisions énergétiques renouvelables.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> Normalisation et dédoublonnage de <code>4 950</code> relevés sur <code>6</code> stations | Architecture dbt en 3 couches (<code>staging</code>, <code>intermediate</code>, <code>marts</code>) | <code>10/10</code> tests d'intégrité dbt validés.
-            </div>
-            <div class="stack-tags">
-              <span>Airbyte</span><span>dbt Core</span><span>PostgreSQL</span><span>AWS RDS</span><span>AWS ECS</span><span>CloudWatch</span><span>Docker</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Unification résiliente de relevés météorologiques hétérogènes (flux JSON InfoClimat et stations Excel Weather Underground) vers PostgreSQL / Amazon RDS (Paris) pour alimenter les prévisions énergétiques renouvelables.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Normalisation et dédoublonnage de <code>4 950</code> relevés sur <code>6</code> stations | Architecture dbt en 3 couches (<code>staging</code>, <code>intermediate</code>, <code>marts</code>) | <code>10/10</code> tests d'intégrité dbt validés.</div>
+            <div class="stack-tags"><span>Airbyte</span><span>dbt Core</span><span>PostgreSQL</span><span>AWS RDS</span><span>AWS ECS</span><span>CloudWatch</span><span>Docker</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="nosql">
           <div class="card-media">
-            <img src="assets/images/noscites-ha-failover.png" alt="Architecture MongoDB Haute Disponibilité NosCités" class="preview-img" data-caption="NosCités — Replica Set 3 noeuds avec basculement automatique et Sharding géographique par zones">
+            <img src="assets/images/noscites-logo.png" alt="Logo entreprise cliente NosCités" class="preview-img" data-caption-logo="Client : NosCités — Observatoire Territorial & Habitat Citoyen (Paris · Lyon)" data-caption-diagram="NosCités — Logigramme MongoDB Haute Disponibilité (rs0) et Sharding par Zones (Paris / Lyon)">
             <div class="media-bar">
               <span class="domain-tag">NoSQL Distribué &amp; Sharding</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/noscites-ha-failover.png" data-secondary="assets/images/noscites-zone-sharding.png" data-label-primary="Voir Isolation par Zones" data-label-secondary="Voir Haute Disponibilité">Voir Isolation par Zones</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/noscites-logo.png" data-secondary="assets/images/noscites-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>NosCités — Haute Disponibilité MongoDB &amp; Sharding Géographique</h3>
-            <p class="card-desc">
-              Déploiement automatisé d'un Replica Set à 3 noeuds (Primary, Secondary, Arbiter) assurant la tolérance aux pannes, et d'un cluster shardé multi-zones garantissant le confinement territorial des données entre Paris et Lyon.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> Élection et basculement (failover) automatiques validés sans perte de données | <code>105 858</code> annonces distribuées | <code>100 %</code> d'étanchéité physique entre <code>ZONE_PARIS</code> et <code>ZONE_LYON</code>.
-            </div>
-            <div class="stack-tags">
-              <span>MongoDB</span><span>Replica Set</span><span>Zone Sharding</span><span>mongos</span><span>JavaScript</span><span>Python</span><span>PowerShell</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Déploiement automatisé d'un Replica Set à 3 noeuds (Primary, Secondary, Arbiter) assurant la tolérance aux pannes, et d'un cluster shardé multi-zones garantissant le confinement territorial des données entre Paris et Lyon.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Élection et basculement (failover) automatiques validés sans perte de données | <code>105 858</code> annonces distribuées | <code>100 %</code> d'étanchéité physique entre <code>ZONE_PARIS</code> et <code>ZONE_LYON</code>.</div>
+            <div class="stack-tags"><span>MongoDB</span><span>Replica Set</span><span>Zone Sharding</span><span>mongos</span><span>JavaScript</span><span>Python</span><span>PowerShell</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="rag-mlops cloud-elt">
           <div class="card-media">
-            <img src="assets/images/seattle-mlops-benchmark.png" alt="Évaluation des modèles énergétiques Seattle" class="preview-img" data-caption="Seattle Building Energy — Sélection du modèle GradientBoosting et exposition REST serverless">
+            <img src="assets/images/seattle-logo.png" alt="Logo client City of Seattle" class="preview-img" data-caption-logo="Client : City of Seattle — Office of Sustainability & Benchmarking Énergétique Urbain" data-caption-diagram="Seattle Building Energy — Logigramme d'architecture MLOps (scikit-learn, BentoML & Google Cloud Run)">
             <div class="media-bar">
               <span class="domain-tag">Industrialisation MLOps &amp; Serverless</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/seattle-mlops-benchmark.png" data-secondary="assets/images/seattle-target-log.png" data-label-primary="Voir Normalisation Log" data-label-secondary="Voir Benchmark Modèles">Voir Normalisation Log</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/seattle-logo.png" data-secondary="assets/images/seattle-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>Seattle Building Energy — API MLOps sur Google Cloud Run</h3>
-            <p class="card-desc">
-              Industrialisation d'un pipeline scikit-learn prédisant la consommation énergétique annuelle des bâtiments non résidentiels de Seattle : contrat d'entrée strict Pydantic v2, serveur ASGI BentoML et déploiement serverless.
-            </p>
-            <div class="metrics-box">
-              <strong>Résultats vérifiés :</strong> Modèle <code>GradientBoostingRegressor</code> optimisé par validation croisée (cible <code>log1p</code> / restitution <code>expm1</code> en kBtu) | Rejet automatique des requêtes hors bornes physiques | Mise à l'échelle à zéro sur Cloud Run.
-            </div>
-            <div class="stack-tags">
-              <span>Python</span><span>scikit-learn</span><span>BentoML</span><span>Pydantic v2</span><span>pytest</span><span>Docker</span><span>Google Cloud Run</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/seattle-building-energy-prediction" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Industrialisation d'un pipeline scikit-learn prédisant la consommation énergétique annuelle des bâtiments non résidentiels de Seattle : contrat d'entrée strict Pydantic v2, serveur ASGI BentoML et déploiement serverless.</p>
+            <div class="metrics-box"><strong>Résultats vérifiés :</strong> Modèle <code>GradientBoostingRegressor</code> optimisé (<code>R² = 0,63</code>, cible <code>log1p</code> / restitution <code>expm1</code> en kBtu) | Rejet automatique des requêtes hors bornes physiques | Scale-to-zero sur Cloud Run.</div>
+            <div class="stack-tags"><span>Python</span><span>scikit-learn</span><span>BentoML</span><span>Pydantic v2</span><span>pytest</span><span>Docker</span><span>Google Cloud Run</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/seattle-building-energy-prediction" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
 
         <article class="project-card" data-category="nosql">
           <div class="card-media">
-            <img src="assets/images/healthcare-migration-arch.png" alt="Architecture du pipeline de migration médicale" class="preview-img" data-caption="Healthcare Migration — Pipeline ETL conteneurisé séquentiel et sécurisation RBAC MongoDB">
+            <img src="assets/images/healthcare-logo.png" alt="Logo entreprise cliente MedCare Data Systems" class="preview-img" data-caption-logo="Client : MedCare Data Systems — Systèmes d'Information Hospitaliers & Dossiers Patients" data-caption-diagram="Healthcare Migration — Logigramme du pipeline ETL conteneurisé en 4 portes Fail-Fast & RBAC MongoDB">
             <div class="media-bar">
               <span class="domain-tag">ETL Conteneurisé &amp; Sécurité NoSQL</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/healthcare-migration-arch.png" data-secondary="assets/images/healthcare-compass-proof.png" data-label-primary="Voir Schéma MongoDB" data-label-secondary="Voir Architecture">Voir Schéma MongoDB</button>
+              <button type="button" class="switch-view-btn" data-primary="assets/images/healthcare-logo.png" data-secondary="assets/images/healthcare-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
             </div>
           </div>
           <div class="card-body">
             <h3>Healthcare Migration — Pipeline ETL Sécurisé vers MongoDB</h3>
-            <p class="card-desc">
-              Chaîne de migration entièrement automatisée sous Docker Compose transférant des dossiers médicaux plats vers MongoDB en quatre portes séquentielles : nettoyage/dédoublonnage, indexation, audit d'intégrité et tests unitaires.
-            </p>
-            <div class="metrics-box">
-              <strong>Benchmarks vérifiés :</strong> <code>54 966</code> dossiers médicaux uniques migrés et typés sans intervention manuelle | Séparation stricte entre compte d'administration et rôle applicatif restreint (RBAC).
-            </div>
-            <div class="stack-tags">
-              <span>Python</span><span>MongoDB</span><span>RBAC</span><span>Indexation</span><span>pytest</span><span>Docker Compose</span>
-            </div>
-            <div class="card-footer">
-              <a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a>
-            </div>
+            <p class="card-desc">Chaîne de migration entièrement automatisée sous Docker Compose transférant des dossiers médicaux plats vers MongoDB en quatre portes séquentielles : nettoyage/dédoublonnage, indexation, audit d'intégrité et tests unitaires.</p>
+            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>54 966</code> dossiers médicaux uniques migrés et typés sans intervention manuelle | Séparation stricte entre compte d'administration et rôle applicatif restreint (RBAC).</div>
+            <div class="stack-tags"><span>Python</span><span>MongoDB</span><span>RBAC</span><span>Indexation</span><span>pytest</span><span>Docker Compose</span></div>
+            <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
         </article>
       </div>
@@ -327,6 +264,7 @@
         const secondary = btn.getAttribute('data-secondary');
         const showingPrimary = img.getAttribute('src') === primary;
         img.setAttribute('src', showingPrimary ? secondary : primary);
+        img.classList.toggle('is-diagram', showingPrimary);
         btn.textContent = showingPrimary
           ? btn.getAttribute('data-label-secondary')
           : btn.getAttribute('data-label-primary');
@@ -341,7 +279,10 @@
     document.querySelectorAll('.preview-img').forEach((img) => {
       img.addEventListener('click', () => {
         modalImg.src = img.src;
-        modalCaption.textContent = img.getAttribute('data-caption') || img.alt;
+        const isDiag = img.classList.contains('is-diagram');
+        modalCaption.textContent = isDiag
+          ? (img.getAttribute('data-caption-diagram') || img.alt)
+          : (img.getAttribute('data-caption-logo') || img.alt);
         modal.classList.add('open');
         modal.setAttribute('aria-hidden', 'false');
       });
