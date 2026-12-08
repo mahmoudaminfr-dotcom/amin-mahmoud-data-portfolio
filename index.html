@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Amin Mahmoud | Portfolio Data Engineer</title>
-  <meta name="description" content="Portfolio Data Engineer d'Amin Mahmoud : Pipelines Batch et Streaming CDC, Lakehouse, Cloud AWS et GCP, Recherche Semantique RAG et MLOps.">
+  <meta name="description" content="Portfolio Data Engineer d'Amin Mahmoud : 8 projets de formation Data Engineering (Streaming CDC, Lakehouse, Cloud AWS et GCP, Recherche Vectorielle RAG et MLOps) avec preuves et benchmarks.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="hero">
     <div class="container hero-inner">
-      <div class="hero-badge">INGÉNIERIE DES DONNÉES &amp; ARCHITECTURES CLOUD</div>
+      <div class="hero-badge">PARCOURS DATA ENGINEER — PROJETS DE FORMATION &amp; ARCHITECTURES CLOUD</div>
       <h1>Amin Mahmoud</h1>
       <p class="hero-role">Data Engineer — Pipelines Batch &amp; Streaming CDC, Lakehouse, Cloud AWS/GCP, Systèmes RAG &amp; MLOps</p>
       <p class="hero-summary">
-        Conception, automatisation et mise en production de plateformes de données fiables, sobres et gouvernées :
-        contrats de qualité bloquants, conformité RGPD / RBAC native et maîtrise FinOps des infrastructures Cloud.
+        Huit projets de formation réalisés de bout en bout à partir de scénarios métiers réalistes : conception de plateformes
+        de données sobres et gouvernées, contrats de qualité bloquants, conformité RGPD / RBAC native et preuves d'exécution vérifiables.
       </p>
       <div class="hero-actions">
         <a href="https://github.com/mahmoudaminfr-dotcom" target="_blank" rel="noopener" class="btn btn-primary">Profil GitHub</a>
@@ -29,11 +29,11 @@
     <div class="container kpi-grid">
       <div class="kpi-card">
         <span class="kpi-value">8</span>
-        <span class="kpi-label">Réalisations industrialisées de bout en bout</span>
+        <span class="kpi-label">Projets de formation documentés avec preuves</span>
       </div>
       <div class="kpi-card">
         <span class="kpi-value">&lt; 1 s | 0,42 ms</span>
-        <span class="kpi-label">Latence Streaming CDC &amp; Recherche vectorielle</span>
+        <span class="kpi-label">Latence Streaming CDC &amp; Recherche FAISS locale</span>
       </div>
       <div class="kpi-card">
         <span class="kpi-value">168 000+</span>
@@ -49,12 +49,16 @@
   <main class="container main-content">
     <section id="realisations">
       <div class="section-header">
-        <h2>Réalisations Techniques par Organisation Cliente</h2>
-        <p>Chaque carte affiche en première vue le logo de l'entreprise cliente : cliquez sur <strong>Voir le Logigramme</strong> pour afficher son schéma d'architecture technique, puis cliquez sur l'image pour l'agrandir en haute définition.</p>
+        <h2>Projets de Formation Data Engineering (8 Cas Métiers)</h2>
+        <p>Chaque carte présente un projet réalisé dans le cadre de mon parcours de formation Data Engineer : basculez sur <strong>Voir le Logigramme</strong> pour inspecter l'architecture, et consultez les liens <strong>Preuves &amp; benchmarks</strong> associés à chaque indicateur chiffré.</p>
+      </div>
+
+      <div class="training-notice">
+        <strong>Transparence &amp; vérifiabilité :</strong> les organisations illustrées ci-dessous correspondent aux cas d'étude métiers de mes projets de formation. Chaque métrique affichée renvoie directement vers son fichier de benchmark, sa suite de tests automatisés ou sa capture d'exécution dans le dépôt public associé.
       </div>
 
       <div class="filter-bar" role="tablist" aria-label="Filtrer par domaine">
-        <button class="filter-btn active" data-filter="all">Toutes (8)</button>
+        <button class="filter-btn active" data-filter="all">Tous les projets (8)</button>
         <button class="filter-btn" data-filter="streaming">Streaming CDC &amp; Lakehouse</button>
         <button class="filter-btn" data-filter="rag-mlops">NLP, RAG &amp; MLOps</button>
         <button class="filter-btn" data-filter="cloud-elt">Cloud, ELT &amp; Orchestration</button>
@@ -64,16 +68,25 @@
       <div class="project-grid">
         <article class="project-card" data-category="streaming cloud-elt">
           <div class="card-media">
-            <img src="assets/images/sport-data-logo.png" alt="Logo entreprise cliente Sport Data Solution" class="preview-img" data-caption-logo="Client : Sport Data Solution — Performance RH, Mobilité Durable & Analytique Sportive" data-caption-diagram="Sport Data Solution — Logigramme d'architecture découplée à deux vitesses (CDC temps réel & Lakehouse)">
+            <img src="assets/images/sport-data-logo.png" alt="Illustration du cas métier Sport Data Solution" class="preview-img" data-caption-logo="Cas métier (projet de formation) : Sport Data Solution — Mobilité Durable & Analytique Sportive" data-caption-diagram="Sport Data Solution — Logigramme d'architecture découplée à deux vitesses (CDC temps réel & Lakehouse)">
             <div class="media-bar">
               <span class="domain-tag">Streaming CDC &amp; Lakehouse</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/sport-data-logo.png" data-secondary="assets/images/sport-data-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/sport-data-logo.png" data-secondary="assets/images/sport-data-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>Sport Data Solution — Plateforme Hybride CDC &amp; Lakehouse</h3>
             <p class="card-desc">Plateforme à deux vitesses automatisant l'éligibilité aux avantages salariés (mobilité durable et bien-être sportif) : capture WAL temps réel vers Slack et recalcul analytique quotidien Médaillon sans JVM sous Kestra.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Notification CDC <code>&lt; 1 s</code> | Recalcul Gold <code>~100 ms</code> (<code>161</code> salariés, <code>1 723</code> séances, budget certifié <code>168 824,50 EUR</code>) | <code>22/22</code> contrats Soda Core | <code>36/36</code> tests <code>pytest</code>.</div>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> Notification CDC <code>&lt; 1 s</code> | Recalcul Gold <code>~100 ms</code> (<code>161</code> salariés, <code>1 723</code> séances, budget certifié <code>168 824,50 EUR</code>) | <code>22/22</code> contrats Soda Core | <code>36/36</code> tests <code>pytest</code>.</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc/blob/main/notebooks/sport_data_solution_audit_analytique.ipynb" target="_blank" rel="noopener" class="proof-link">Notebook d'audit (168 824,50 EUR)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc/blob/main/config/soda/checks_pipeline.yml" target="_blank" rel="noopener" class="proof-link">22 contrats Soda Core</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc/blob/main/tests/test_streaming_cdc.py" target="_blank" rel="noopener" class="proof-link">Tests CDC &amp; 36 pytest</a>
+            </div>
             <div class="stack-tags"><span>PostgreSQL 16</span><span>Debezium</span><span>Redpanda</span><span>Polars</span><span>DuckDB</span><span>Delta Lake</span><span>Kestra</span><span>Soda Core</span><span>Power BI</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/sport-data-solution-benefits-poc" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -81,16 +94,25 @@
 
         <article class="project-card" data-category="rag-mlops">
           <div class="card-media">
-            <img src="assets/images/puls-events-logo.png" alt="Logo entreprise cliente Puls-Events" class="preview-img" data-caption-logo="Client : Puls-Events — Plateforme de Découverte d'Événements Culturels en Temps Réel" data-caption-diagram="Puls-Events — Logigramme d'architecture du moteur RAG (Open Agenda, FAISS & Mistral)">
+            <img src="assets/images/puls-events-logo.png" alt="Illustration du cas métier Puls-Events" class="preview-img" data-caption-logo="Cas métier (projet de formation) : Puls-Events — Découverte d'Événements Culturels" data-caption-diagram="Puls-Events — Logigramme d'architecture du prototype RAG (Open Agenda, FAISS disque local & Mistral)">
             <div class="media-bar">
               <span class="domain-tag">NLP &amp; Recherche Vectorielle RAG</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/puls-events-logo.png" data-secondary="assets/images/puls-events-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/puls-events-logo.png" data-secondary="assets/images/puls-events-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
-            <h3>Puls-Events — Moteur de Recherche Sémantique &amp; Assistant RAG</h3>
-            <p class="card-desc">Assistant de recommandation culturelle sur données Open Agenda actualisées : normalisation stricte des horaires locaux (Europe/Paris), découpage contextuel enrichi, indexation FAISS et évaluation automatisée anti-hallucination.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>1 000</code> événements (<code>2 703</code> vecteurs dim. <code>1024</code>) | Recherche FAISS <code>0,42 ms</code> | Hit Rate @ 5 : <code>87,5 %</code> | Exactitude des 5 faits clés : <code>100 %</code> sur le Top-5 | Garde-fous hors-périmètre : <code>100 %</code>.</div>
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
+            <h3>Puls-Events — Prototype de Recherche Sémantique &amp; Assistant RAG</h3>
+            <p class="card-desc">Prototype d'assistant culturel sur données Open Agenda : conversion stricte des horaires locaux (Europe/Paris), découpage contextuel enrichi, index FAISS sauvegardé sur disque local et évaluation automatisée.</p>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> <code>1 000</code> événements (<code>2 703</code> vecteurs dim. <code>1024</code>) | Recherche FAISS locale <code>0,42 ms</code> | Hit Rate @ 5 : <code>87,5 %</code> (<code>7/8</code>) | Cosinus : <code>0,9235</code> | Hors-périmètre : <code>100 %</code> (<code>3/3</code>).</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag/blob/main/data/evaluation/evaluation_summary.csv" target="_blank" rel="noopener" class="proof-link">Benchmark CSV (87,5 % · 0,42 ms)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag/blob/main/data/evaluation/evaluation_results.json" target="_blank" rel="noopener" class="proof-link">Détail JSON des 11 cas</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag/actions/runs/43032463905" target="_blank" rel="noopener" class="proof-link">CI GitHub Actions (23 pytest)</a>
+            </div>
             <div class="stack-tags"><span>Python 3.12</span><span>LangChain</span><span>Mistral</span><span>FAISS</span><span>Open Agenda API</span><span>Streamlit</span><span>pytest</span><span>GitHub Actions</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/puls-events-rag" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -98,16 +120,25 @@
 
         <article class="project-card" data-category="cloud-elt">
           <div class="card-media">
-            <img src="assets/images/bottleneck-logo.png" alt="Logo entreprise cliente BottleNeck" class="preview-img" data-caption-logo="Client : BottleNeck — Maison de Vins Fins, Millésimes d'Exception & E-Commerce" data-caption-diagram="BottleNeck — Logigramme d'orchestration Kestra, staging isolé DuckDB et contrôles Fail-Fast">
+            <img src="assets/images/bottleneck-logo.png" alt="Illustration du cas métier BottleNeck" class="preview-img" data-caption-logo="Cas métier (projet de formation) : BottleNeck — Distribution de Vins & Réconciliation E-Commerce" data-caption-diagram="BottleNeck — Logigramme d'orchestration Kestra, staging isolé DuckDB et contrôles Fail-Fast">
             <div class="media-bar">
               <span class="domain-tag">Orchestration &amp; Qualité Fail-Fast</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/bottleneck-logo.png" data-secondary="assets/images/bottleneck-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/bottleneck-logo.png" data-secondary="assets/images/bottleneck-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>BottleNeck — Orchestration Kestra &amp; Réconciliation ERP/CMS</h3>
-            <p class="card-desc">Automatisation mensuelle du rapprochement entre référentiel ERP et ventes e-commerce : staging isolé respectant le verrou d'écriture DuckDB, contrôles bloquants à chaque étape, exports parallèles et pointeur atomique.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>714</code> produits réconciliés | Chiffre d'affaires certifié : <code>70 568,60 EUR</code> | <code>5/5</code> portes de tests Fail-Fast | Détection Z-score (<code>30</code> millésimes premium / <code>684</code> courants).</div>
+            <p class="card-desc">Automatisation mensuelle du rapprochement entre référentiel ERP et ventes e-commerce : staging isolé DuckDB, contrôles bloquants à chaque étape, certification du chiffre d'affaires et détection statistique des prix atypiques.</p>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> <code>714</code> produits réconciliés | Chiffre d'affaires certifié : <code>70 568,60 EUR</code> | <code>5/5</code> portes Fail-Fast | Z-score tarifaire (<code>30</code> vins repérés par leur prix / <code>684</code> courants).</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline/blob/main/screenshot/3_kestra_logs_tests102026.png" target="_blank" rel="noopener" class="proof-link">Capture logs 5/5 tests &amp; Z-score prix</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline/blob/main/screenshot/2_kestra_gantt_success102026.png" target="_blank" rel="noopener" class="proof-link">Capture Gantt Kestra</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline/blob/main/Mahmoud_Amin_2_workflow_102026.yaml" target="_blank" rel="noopener" class="proof-link">Workflow YAML &amp; SQL</a>
+            </div>
             <div class="stack-tags"><span>Kestra</span><span>DuckDB</span><span>Python</span><span>SQL</span><span>Pandas</span><span>Docker Compose</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/bottleneck-kestra-data-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -115,16 +146,25 @@
 
         <article class="project-card" data-category="streaming cloud-elt">
           <div class="card-media">
-            <img src="assets/images/indutechdata-logo.png" alt="Logo entreprise cliente InduTechData" class="preview-img" data-caption-logo="Client : InduTechData — Systèmes Industriels Connectés & Infrastructure Cloud Hybride" data-caption-diagram="InduTechData — Schéma d'infrastructure Cloud hybride On-Premise vers AWS & Streaming">
+            <img src="assets/images/indutechdata-logo.png" alt="Illustration du cas métier InduTechData" class="preview-img" data-caption-logo="Cas métier (projet de formation) : InduTechData — Architecture Cloud Hybride & Flux Temps Réel" data-caption-diagram="InduTechData — Schéma d'infrastructure Cloud hybride On-Premise vers AWS & Streaming">
             <div class="media-bar">
               <span class="domain-tag">Cloud Hybride AWS &amp; Streaming</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/indutechdata-logo.png" data-secondary="assets/images/indutechdata-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/indutechdata-logo.png" data-secondary="assets/images/indutechdata-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>InduTechData — Architecture Cloud Hybride AWS &amp; PySpark Streaming</h3>
             <p class="card-desc">Modélisation d'une infrastructure hybride sécurisée (On-Premise vers AWS S3, Redshift, EventBridge) couplée à un pipeline conteneurisé de traitement en continu de tickets clients sous Redpanda et PySpark Structured Streaming.</p>
-            <div class="metrics-box"><strong>Résultats vérifiés :</strong> Ingestion continue sans perte via volume persistant Redpanda | Enrichissement par priorité au fil de l'eau | Export analytique colonnaire Parquet et agrégation temps réel par équipe.</div>
+            <div class="metrics-box"><strong>Résultats vérifiés :</strong> Ingestion continue sans perte via volume persistant Redpanda | Qualification par priorité au fil de l'eau | Export analytique colonnaire Parquet et agrégation temps réel par équipe.</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming/blob/main/spark_etl/spark_processor.py" target="_blank" rel="noopener" class="proof-link">Job PySpark Streaming</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming/blob/main/metrique%20AWS.xlsx" target="_blank" rel="noopener" class="proof-link">Métriques &amp; coûts AWS (.xlsx)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming/blob/main/Mahmoud_Amin_3_D%C3%A9mo%20streaming%20donn%C3%A9es%20Redpanda%20et%20Spark_102026.mp4" target="_blank" rel="noopener" class="proof-link">Capture vidéo streaming</a>
+            </div>
             <div class="stack-tags"><span>AWS</span><span>Redpanda</span><span>PySpark Streaming</span><span>Python</span><span>Parquet</span><span>Docker Compose</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/indutechdata-hybrid-cloud-streaming" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -132,16 +172,25 @@
 
         <article class="project-card" data-category="cloud-elt">
           <div class="card-media">
-            <img src="assets/images/greenandcoop-logo.png" alt="Logo entreprise cliente GreenAndCoop" class="preview-img" data-caption-logo="Client : GreenAndCoop — Coopérative d'Électricité 100 % Renouvelable (Hauts-de-France)" data-caption-diagram="GreenAndCoop — Logigramme d'architecture ELT météorologique (Airbyte, dbt Core & AWS RDS)">
+            <img src="assets/images/greenandcoop-logo.png" alt="Illustration du cas métier GreenAndCoop" class="preview-img" data-caption-logo="Cas métier (projet de formation) : GreenAndCoop — Prévisions Météorologiques pour l'Énergie Renouvelable" data-caption-diagram="GreenAndCoop — Logigramme d'architecture ELT météorologique (Airbyte, dbt Core & AWS RDS)">
             <div class="media-bar">
               <span class="domain-tag">Pipeline ELT &amp; Modélisation dbt</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/greenandcoop-logo.png" data-secondary="assets/images/greenandcoop-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/greenandcoop-logo.png" data-secondary="assets/images/greenandcoop-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>GreenAndCoop — Pipeline ELT Météorologique Airbyte, dbt &amp; AWS</h3>
             <p class="card-desc">Unification résiliente de relevés météorologiques hétérogènes (flux JSON InfoClimat et stations Excel Weather Underground) vers PostgreSQL / Amazon RDS (Paris) pour alimenter les prévisions énergétiques renouvelables.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Normalisation et dédoublonnage de <code>4 950</code> relevés sur <code>6</code> stations | Architecture dbt en 3 couches (<code>staging</code>, <code>intermediate</code>, <code>marts</code>) | <code>10/10</code> tests d'intégrité dbt validés.</div>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> Normalisation et dédoublonnage de <code>4 950</code> relevés sur <code>6</code> stations | Architecture dbt en 3 couches (<code>staging</code>, <code>intermediate</code>, <code>marts</code>) | <code>10/10</code> tests d'intégrité dbt validés.</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline/blob/main/docs/screenshots/06_postgres_raw_tables_count.png" target="_blank" rel="noopener" class="proof-link">Capture RDS (4 950 relevés)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline/blob/main/dbt/greenandcoop_dbt/models/marts/schema.yml" target="_blank" rel="noopener" class="proof-link">10 tests dbt (schema.yml)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline/blob/main/docs/screenshots/CloudWatch.png" target="_blank" rel="noopener" class="proof-link">Capture AWS CloudWatch</a>
+            </div>
             <div class="stack-tags"><span>Airbyte</span><span>dbt Core</span><span>PostgreSQL</span><span>AWS RDS</span><span>AWS ECS</span><span>CloudWatch</span><span>Docker</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/greenandcoop-weather-elt-pipeline" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -149,16 +198,25 @@
 
         <article class="project-card" data-category="nosql">
           <div class="card-media">
-            <img src="assets/images/noscites-logo.png" alt="Logo entreprise cliente NosCités" class="preview-img" data-caption-logo="Client : NosCités — Observatoire Territorial & Habitat Citoyen (Paris · Lyon)" data-caption-diagram="NosCités — Logigramme MongoDB Haute Disponibilité (rs0) et Sharding par Zones (Paris / Lyon)">
+            <img src="assets/images/noscites-logo.png" alt="Illustration du cas métier NosCités" class="preview-img" data-caption-logo="Cas métier (projet de formation) : NosCités — Continuité de Service & Partitionnement Territorial" data-caption-diagram="NosCités — Logigramme MongoDB Haute Disponibilité (rs0) et Sharding par Zones (Paris / Lyon)">
             <div class="media-bar">
               <span class="domain-tag">NoSQL Distribué &amp; Sharding</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/noscites-logo.png" data-secondary="assets/images/noscites-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/noscites-logo.png" data-secondary="assets/images/noscites-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>NosCités — Haute Disponibilité MongoDB &amp; Sharding Géographique</h3>
             <p class="card-desc">Déploiement automatisé d'un Replica Set à 3 noeuds (Primary, Secondary, Arbiter) assurant la tolérance aux pannes, et d'un cluster shardé multi-zones garantissant le confinement territorial des données entre Paris et Lyon.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> Élection et basculement (failover) automatiques validés sans perte de données | <code>105 858</code> annonces distribuées | <code>100 %</code> d'étanchéité physique entre <code>ZONE_PARIS</code> et <code>ZONE_LYON</code>.</div>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> Élection et basculement (failover) automatiques validés sans perte de données | <code>105 858</code> annonces distribuées | <code>100 %</code> d'étanchéité physique entre <code>ZONE_PARIS</code> et <code>ZONE_LYON</code>.</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha/blob/main/scripts/07_verify_distribution.js" target="_blank" rel="noopener" class="proof-link">Audit 105 858 annonces</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha/blob/main/scripts/03_test_failover.ps1" target="_blank" rel="noopener" class="proof-link">Test failover automatique</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha/blob/main/analyse_stats.py" target="_blank" rel="noopener" class="proof-link">Script d'analyse</a>
+            </div>
             <div class="stack-tags"><span>MongoDB</span><span>Replica Set</span><span>Zone Sharding</span><span>mongos</span><span>JavaScript</span><span>Python</span><span>PowerShell</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/noscites-mongodb-sharding-ha" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -166,16 +224,26 @@
 
         <article class="project-card" data-category="rag-mlops cloud-elt">
           <div class="card-media">
-            <img src="assets/images/seattle-logo.png" alt="Logo client City of Seattle" class="preview-img" data-caption-logo="Client : City of Seattle — Office of Sustainability & Benchmarking Énergétique Urbain" data-caption-diagram="Seattle Building Energy — Logigramme d'architecture MLOps (scikit-learn, BentoML & Google Cloud Run)">
+            <img src="assets/images/seattle-logo.png" alt="Illustration du cas métier Seattle Building Energy" class="preview-img" data-caption-logo="Cas métier (projet de formation) : Seattle Building Energy — Prédiction Énergétique Non Résidentielle" data-caption-diagram="Seattle Building Energy — Logigramme d'architecture MLOps (scikit-learn, BentoML & Google Cloud Run)">
             <div class="media-bar">
-              <span class="domain-tag">Industrialisation MLOps &amp; Serverless</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/seattle-logo.png" data-secondary="assets/images/seattle-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <span class="domain-tag">Industrialisation MLOps &amp; API</span>
+              <div class="media-actions">
+                <button type="button" class="capture-modal-btn" data-capture-src="assets/images/seattle-api-secours.png" data-capture-caption="Seattle Building Energy — Capture de secours de l'API BentoML (POST /predict 200 OK, garde-fous Pydantic v2 et 5/5 tests pytest)">Capture API (Secours)</button>
+                <button type="button" class="switch-view-btn" data-primary="assets/images/seattle-logo.png" data-secondary="assets/images/seattle-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
-            <h3>Seattle Building Energy — API MLOps sur Google Cloud Run</h3>
-            <p class="card-desc">Industrialisation d'un pipeline scikit-learn prédisant la consommation énergétique annuelle des bâtiments non résidentiels de Seattle : contrat d'entrée strict Pydantic v2, serveur ASGI BentoML et déploiement serverless.</p>
-            <div class="metrics-box"><strong>Résultats vérifiés :</strong> Modèle <code>GradientBoostingRegressor</code> optimisé (<code>R² = 0,63</code>, cible <code>log1p</code> / restitution <code>expm1</code> en kBtu) | Rejet automatique des requêtes hors bornes physiques | Scale-to-zero sur Cloud Run.</div>
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
+            <h3>Seattle Building Energy — API Prédictive BentoML &amp; Cloud Run</h3>
+            <p class="card-desc">Industrialisation d'un pipeline scikit-learn prédisant la consommation énergétique annuelle des bâtiments non résidentiels de Seattle : contrat strict Pydantic v2, serveur ASGI BentoML et conteneurisation Cloud Run (capture de secours fournie hors service actif).</p>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> Modèle <code>GradientBoostingRegressor</code> (<code>R² = 0,63</code>, cible <code>log1p</code> / restitution <code>expm1</code> en kBtu) | <code>5/5</code> tests d'intégration ASGI &amp; bornes Pydantic v2.</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="assets/images/seattle-api-secours.png" target="_blank" rel="noopener" class="proof-link">Capture API BentoML (secours)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/seattle-building-energy-prediction/blob/main/notebooks/exploration_et_modelisation.ipynb" target="_blank" rel="noopener" class="proof-link">Notebook benchmark (R² = 0,63)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/seattle-building-energy-prediction/blob/main/test_api.py" target="_blank" rel="noopener" class="proof-link">Suite pytest (test_api.py)</a>
+            </div>
             <div class="stack-tags"><span>Python</span><span>scikit-learn</span><span>BentoML</span><span>Pydantic v2</span><span>pytest</span><span>Docker</span><span>Google Cloud Run</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/seattle-building-energy-prediction" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -183,16 +251,25 @@
 
         <article class="project-card" data-category="nosql">
           <div class="card-media">
-            <img src="assets/images/healthcare-logo.png" alt="Logo entreprise cliente MedCare Data Systems" class="preview-img" data-caption-logo="Client : MedCare Data Systems — Systèmes d'Information Hospitaliers & Dossiers Patients" data-caption-diagram="Healthcare Migration — Logigramme du pipeline ETL conteneurisé en 4 portes Fail-Fast & RBAC MongoDB">
+            <img src="assets/images/healthcare-logo.png" alt="Illustration du cas métier Healthcare Migration" class="preview-img" data-caption-logo="Cas métier (projet de formation) : Healthcare Migration — Migration & Sécurisation RBAC de Dossiers Médicaux" data-caption-diagram="Healthcare Migration — Logigramme du pipeline ETL conteneurisé en 4 portes Fail-Fast & RBAC MongoDB">
             <div class="media-bar">
               <span class="domain-tag">ETL Conteneurisé &amp; Sécurité NoSQL</span>
-              <button type="button" class="switch-view-btn" data-primary="assets/images/healthcare-logo.png" data-secondary="assets/images/healthcare-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir le Logo Client">Voir le Logigramme</button>
+              <div class="media-actions">
+                <button type="button" class="switch-view-btn" data-primary="assets/images/healthcare-logo.png" data-secondary="assets/images/healthcare-logigramme.png" data-label-primary="Voir le Logigramme" data-label-secondary="Voir l'Illustration">Voir le Logigramme</button>
+              </div>
             </div>
           </div>
           <div class="card-body">
+            <div class="card-meta-row"><span class="training-pill">Projet de formation</span></div>
             <h3>Healthcare Migration — Pipeline ETL Sécurisé vers MongoDB</h3>
             <p class="card-desc">Chaîne de migration entièrement automatisée sous Docker Compose transférant des dossiers médicaux plats vers MongoDB en quatre portes séquentielles : nettoyage/dédoublonnage, indexation, audit d'intégrité et tests unitaires.</p>
-            <div class="metrics-box"><strong>Benchmarks vérifiés :</strong> <code>54 966</code> dossiers médicaux uniques migrés et typés sans intervention manuelle | Séparation stricte entre compte d'administration et rôle applicatif restreint (RBAC).</div>
+            <div class="metrics-box"><strong>Chiffres mesurés :</strong> <code>54 966</code> dossiers médicaux uniques migrés et typés sans doublon | <code>4</code> portes séquentielles automatisées | Séparation stricte des rôles MongoDB (RBAC).</div>
+            <div class="proof-box">
+              <span class="proof-label">Preuves &amp; benchmarks :</span>
+              <a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration/blob/main/test_migration.py" target="_blank" rel="noopener" class="proof-link">Tests pytest (54 966 dossiers)</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration/blob/main/scripts/verify_migration.py" target="_blank" rel="noopener" class="proof-link">Audit post-migration</a>
+              <a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration/blob/main/init-mongo.js" target="_blank" rel="noopener" class="proof-link">Rôles RBAC (init-mongo.js)</a>
+            </div>
             <div class="stack-tags"><span>Python</span><span>MongoDB</span><span>RBAC</span><span>Indexation</span><span>pytest</span><span>Docker Compose</span></div>
             <div class="card-footer"><a href="https://github.com/mahmoudaminfr-dotcom/healthcare-mongodb-etl-migration" target="_blank" rel="noopener" class="repo-link">Consulter le dépôt GitHub &rarr;</a></div>
           </div>
@@ -219,7 +296,7 @@
         </div>
         <div class="principle-card">
           <h3>4. Industrialisation Reproductible</h3>
-          <p>Environnements verrouillés (uv, Docker), analyse statique automatisée (Ruff), intégration continue GitHub Actions et documentation d'exploitation claire.</p>
+          <p>Environnements verrouillés (uv, Docker), analyse statique automatisée (Ruff), intégration continue GitHub Actions et documentation d'exploitation vérifiable.</p>
         </div>
       </div>
     </section>
@@ -227,7 +304,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Amin Mahmoud — Portfolio Data Engineer</span>
+      <span>Amin Mahmoud — Portfolio Data Engineer (Projets de formation)</span>
       <a href="https://github.com/mahmoudaminfr-dotcom/amin-mahmoud-data-portfolio" target="_blank" rel="noopener">Code source &amp; documentation complète sur GitHub</a>
     </div>
   </footer>
@@ -272,19 +349,34 @@
     });
 
     const modal = document.getElementById('image-modal');
-    const modalImg = document.getElementById('modal-img');
-    const modalCaption = document.getElementById('modal-caption');
-    const modalClose = document.getElementById('modal-close');
+    const modalImg = modal.querySelector('#modal-img');
+    const modalCaption = modal.querySelector('#modal-caption');
+    const modalClose = modal.querySelector('#modal-close');
+
+    function openModalWith(src, captionText) {
+      modalImg.src = src;
+      modalCaption.textContent = captionText;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
 
     document.querySelectorAll('.preview-img').forEach((img) => {
       img.addEventListener('click', () => {
-        modalImg.src = img.src;
         const isDiag = img.classList.contains('is-diagram');
-        modalCaption.textContent = isDiag
+        const cap = isDiag
           ? (img.getAttribute('data-caption-diagram') || img.alt)
           : (img.getAttribute('data-caption-logo') || img.alt);
-        modal.classList.add('open');
-        modal.setAttribute('aria-hidden', 'false');
+        openModalWith(img.src, cap);
+      });
+    });
+
+    document.querySelectorAll('.capture-modal-btn').forEach((btn) => {
+      btn.addEventListener('click', (event) => {
+        event.stopPropagation();
+        openModalWith(
+          btn.getAttribute('data-capture-src'),
+          btn.getAttribute('data-capture-caption')
+        );
       });
     });
 

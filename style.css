@@ -20,7 +20,7 @@ body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background
 .hero-badge { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; background: rgba(255, 255, 255, 0.14); padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
 .hero h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
 .hero-role { font-size: 1.15rem; font-weight: 600; color: #bfdbfe; margin-bottom: 14px; }
-.hero-summary { max-width: 820px; color: #e2e8f0; font-size: 1rem; margin-bottom: 26px; }
+.hero-summary { max-width: 860px; color: #e2e8f0; font-size: 1rem; margin-bottom: 26px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn { display: inline-block; padding: 10px 20px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: transform 0.15s ease, background-color 0.15s ease; }
 .btn:hover { transform: translateY(-1px); }
@@ -36,6 +36,7 @@ body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background
 .section-header { margin-bottom: 24px; }
 .section-header h2 { font-size: 1.7rem; color: var(--navy); margin-bottom: 6px; }
 .section-header p { color: var(--muted); }
+.training-notice { background: var(--accent-soft); border: 1px solid #bfdbfe; border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin-bottom: 22px; font-size: 0.92rem; color: var(--navy); }
 .filter-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
 .filter-btn { padding: 8px 16px; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; font-size: 0.9rem; font-weight: 600; cursor: pointer; transition: all 0.15s ease; }
 .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -47,18 +48,27 @@ body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background
 .card-media { background: #f1f5f9; border-bottom: 1px solid var(--border); }
 .preview-img { display: block; width: 100%; height: 270px; object-fit: cover; background: #ffffff; padding: 0; cursor: zoom-in; }
 .preview-img.is-diagram { object-fit: contain; padding: 8px; background: #ffffff; }
-.media-bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 14px; background: #f8fafc; border-top: 1px solid var(--border); gap: 8px; }
-.domain-tag { font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
-.switch-view-btn { background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; border-radius: 6px; padding: 5px 12px; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
-.switch-view-btn:hover { background: #dbeafe; }
+.media-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: 8px 14px; background: #f8fafc; border-top: 1px solid var(--border); gap: 8px; }
+.media-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.domain-tag { font-size: 0.76rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+.switch-view-btn, .capture-modal-btn { background: var(--accent-soft); color: var(--accent); border: 1px solid #bfdbfe; border-radius: 6px; padding: 5px 11px; font-size: 0.79rem; font-weight: 700; cursor: pointer; }
+.switch-view-btn:hover, .capture-modal-btn:hover { background: #dbeafe; }
+.capture-modal-btn { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+.capture-modal-btn:hover { background: #d1fae5; }
 .card-body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 22px; }
-.card-body h3 { font-size: 1.18rem; color: var(--navy); margin-bottom: 10px; }
+.card-meta-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.training-pill { display: inline-block; font-size: 0.73rem; font-weight: 700; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px; }
+.card-body h3 { font-size: 1.16rem; color: var(--navy); margin-bottom: 10px; }
 .card-desc { font-size: 0.94rem; color: var(--muted); margin-bottom: 14px; }
-.metrics-box { background: var(--success-bg); border: 1px solid var(--success-border); border-radius: 8px; padding: 10px 13px; font-size: 0.87rem; color: #14532d; margin-bottom: 16px; }
-.metrics-box code { font-family: "Cascadia Code", Consolas, monospace; font-weight: 700; background: rgba(255, 255, 255, 0.8); padding: 1px 5px; border-radius: 4px; }
+.metrics-box { background: var(--success-bg); border: 1px solid var(--success-border); border-radius: 8px; padding: 10px 13px; font-size: 0.87rem; color: #14532d; margin-bottom: 10px; }
+.metrics-box code { font-family: "Cascadia Code", Consolas, monospace; font-weight: 700; background: rgba(255, 255, 255, 0.85); padding: 1px 5px; border-radius: 4px; }
+.proof-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.82rem; color: var(--muted); margin-bottom: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.proof-label { font-weight: 700; color: var(--navy); margin-right: 2px; }
+.proof-link { display: inline-block; font-weight: 600; color: var(--accent); background: #ffffff; border: 1px solid #cbd5e1; border-radius: 5px; padding: 2px 8px; text-decoration: none; font-size: 0.79rem; }
+.proof-link:hover { background: var(--accent-soft); border-color: var(--accent); text-decoration: none; }
 .stack-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
 .stack-tags span { font-size: 0.78rem; font-weight: 600; background: #f1f5f9; color: #334155; padding: 4px 10px; border-radius: 6px; }
-.card-footer { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); }
+.card-footer { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
 .repo-link { font-size: 0.92rem; font-weight: 700; color: var(--accent); text-decoration: none; }
 .repo-link:hover { text-decoration: underline; }
 .principles-section { margin-top: 56px; }
